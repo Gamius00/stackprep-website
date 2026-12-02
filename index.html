@@ -24,7 +24,8 @@
   <header class="site-header">
     <div class="container site-header__inner">
       <a class="brand" href="/" aria-label="stackprep, zur Startseite">
-        <img class="brand__mark" src="/assets/img/logo-mark.svg" alt="" width="36" height="36">
+        <img class="brand__mark only-light" src="/assets/img/logo-mark.svg" alt="" width="36" height="36">
+        <img class="brand__mark only-dark" src="/assets/img/logo-mark-light.svg" alt="" width="36" height="36">
         <span class="brand__word"><span class="brand__stack">stack</span><span class="brand__prep">prep</span></span>
       </a>
       <nav class="site-nav" aria-label="Hauptnavigation">
@@ -43,7 +44,7 @@
     <section class="hero hero--split" aria-labelledby="hero-title">
       <div class="container hero__inner">
         <div class="hero__copy">
-          <h1 id="hero-title">Schreib deine AP,<br><span class="hero__soft">bevor sie zählt.</span></h1>
+          <h1 id="hero-title">Schreib deine AP,<br><span class="hero__soft">bevor sie zählt</span><span class="cursor cursor--blink" aria-hidden="true"></span></h1>
 
           <ul class="checklist">
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Unterrichtsausfall? Nicht mitgekommen? Wir erklären’s.</span></li>
@@ -59,8 +60,8 @@
         <!-- Bildschirmfoto der App in einem macOS-Fenster -->
         <figure class="window window--shot">
           <div class="window__bar" aria-hidden="true">
-            <span class="window__dots"><i></i><i></i><i></i></span>
-            <p>app.stackprep.de</p>
+            <img class="window__mark" src="/assets/img/logo-mark-light.svg" alt="" width="20" height="20">
+            <p class="path">app.stackprep.de</p>
           </div>
           <img src="/assets/img/app-quiz.webp" width="2000" height="1395" alt="stackprep im Quiz: eine Freitext-Frage, warum ein Webbrowser TCP statt UDP verwendet, mit Antwortfeld und Fortschritt „Frage 12 von 15“.">
         </figure>
@@ -75,12 +76,14 @@
 
     <section id="themen" class="topics-section" aria-labelledby="themen-title">
       <div class="container">
-        <h2 id="themen-title" class="topics-section__title">Was in der AP1 am häufigsten drankommt</h2>
+        <h2 id="themen-title" class="topics-section__title">Was in der AP1 am häufigsten drankommt<span class="cursor" aria-hidden="true"></span></h2>
         <p class="topics-section__lead">Wir zeigen dir, worauf es in der AP ankommt.<br>Egal, wie gut dich deine Berufsschule vorbereitet.</p>
-        <figure class="window window--shot window--chart">
-          <div class="window__bar" aria-hidden="true">
-            <span class="window__dots"><i></i><i></i><i></i></span>
-            <p>AP1 · Anteil der Themen</p>
+        <figure class="card">
+          <figcaption class="visually-hidden">AP1: Anteil der Themen</figcaption>
+          <div class="card__bar" aria-hidden="true">
+            <img class="card__mark only-light" src="/assets/img/logo-mark.svg" alt="" width="22" height="22">
+            <img class="card__mark only-dark" src="/assets/img/logo-mark-light.svg" alt="" width="22" height="22">
+            <p class="path">ap1<span class="path__sep">/</span><strong>themen</strong><span class="cursor cursor--sm"></span></p>
           </div>
           <div class="column-chart">
             <div class="column-chart__scroll">
@@ -150,12 +153,13 @@
 
     <section id="warum" class="topics-section" aria-labelledby="warum-title">
       <div class="container">
-        <h2 id="warum-title" class="topics-section__title">Warum deine Note zählt</h2>
+        <h2 id="warum-title" class="topics-section__title">Warum deine Note zählt<span class="cursor" aria-hidden="true"></span></h2>
         <p class="topics-section__lead">Bestehen ist das Minimum. Eine gute Note öffnet dir Türen.</p>
-        <div class="window window--shot window--chart">
-          <div class="window__bar" aria-hidden="true">
-            <span class="window__dots"><i></i><i></i><i></i></span>
-            <p>Was deine AP-Note dir bringt</p>
+        <div class="card">
+          <div class="card__bar" aria-hidden="true">
+            <img class="card__mark only-light" src="/assets/img/logo-mark.svg" alt="" width="22" height="22">
+            <img class="card__mark only-dark" src="/assets/img/logo-mark-light.svg" alt="" width="22" height="22">
+            <p class="path">ap<span class="path__sep">/</span><strong>deine-note</strong><span class="cursor cursor--sm"></span></p>
           </div>
           <ul class="stats">
               <li class="stat">
@@ -186,7 +190,7 @@
     <section id="warteliste" class="signup-section" aria-labelledby="signup-title">
       <div class="container">
         <div class="signup">
-          <h2 id="signup-title" class="signup__title">Sei beim Start dabei.</h2>
+          <h2 id="signup-title" class="signup__title">Sei beim Start dabei<span class="cursor" aria-hidden="true"></span></h2>
 
           <form class="waitlist" action="/api/waitlist" method="post" data-lead-form="waitlist" aria-labelledby="signup-title">
             <label class="visually-hidden" for="beruf">Wofür lernst du? (freiwillig)</label>

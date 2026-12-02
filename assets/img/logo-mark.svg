@@ -1,14 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="StackPrep">
-  <rect width="512" height="512" rx="116" fill="#0D1330"/>
-  <g stroke-linejoin="round">
-    <!-- Unterste Ebene -->
-    <path d="M256 249 409 329 256 409 103 329z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="8"/>
-    <!-- Mittlere Ebene, mit Abstand zur unteren -->
-    <path d="M256 176 409 256 256 336 103 256z" fill="#FFFFFF" stroke="#0D1330" stroke-width="26"/>
-    <path d="M256 176 409 256 256 336 103 256z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="8"/>
-    <!-- Oberste Ebene mit Terminal-Prompt -->
-    <path d="M256 103 409 183 256 263 103 183z" fill="#FFFFFF" stroke="#0D1330" stroke-width="26"/>
-    <path d="M256 103 409 183 256 263 103 183z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="8"/>
-    <path d="M208 160 234 180 208 200M252 202H296" fill="none" stroke="#0D1330" stroke-width="15" stroke-linecap="round"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="stackprep">
+  <rect width="64" height="64" rx="14" fill="#0D1330"/>
+  <!-- S mit Prompt-Cursor -->
+  <path d="M34 19 H19 a6.5 6.5 0 0 0 0 13 H29 a6.5 6.5 0 0 1 0 13 H14" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="40" y="42.5" width="13" height="6" rx="1.5" fill="#FFFFFF"/>
 </svg>

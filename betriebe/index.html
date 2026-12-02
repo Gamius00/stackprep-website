@@ -24,7 +24,8 @@
   <header class="site-header">
     <div class="container site-header__inner">
       <a class="brand" href="/" aria-label="stackprep, zur Startseite">
-        <img class="brand__mark" src="/assets/img/logo-mark.svg" alt="" width="36" height="36">
+        <img class="brand__mark only-light" src="/assets/img/logo-mark.svg" alt="" width="36" height="36">
+        <img class="brand__mark only-dark" src="/assets/img/logo-mark-light.svg" alt="" width="36" height="36">
         <span class="brand__word"><span class="brand__stack">stack</span><span class="brand__prep">prep</span></span>
       </a>
       <nav class="site-nav" aria-label="Hauptnavigation">
@@ -41,7 +42,7 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="container hero__inner">
         <p class="section__label">Für Ausbildungsbetriebe</p>
-        <h1 id="hero-title">Azubis, die die AP sicher bestehen.</h1>
+        <h1 id="hero-title">Azubis, die die AP sicher bestehen<span class="cursor cursor--blink" aria-hidden="true"></span></h1>
         <p class="hero__lead">stackprep bereitet eure IT-Azubis gezielt auf AP1 und AP2 vor. Für eure Azubis ist es immer kostenlos. Als Pilotbetrieb zahlt auch ihr nichts, bis die nächste AP1 vorbei ist, und entscheidet erst danach über eine jährliche Lizenz.</p>
 
         <form class="lead-form" action="/api/betriebe" method="post" data-lead-form="company" aria-labelledby="anfrage-title">
